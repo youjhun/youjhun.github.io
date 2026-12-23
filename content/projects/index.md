@@ -15,6 +15,7 @@ description: 문제를 정의하고, 데이터를 다듬고, 실험으로 주장
 - [[emg-afe-kicad|EMG 앞단 회로 시뮬레이션]]: 기준전압·증폭·필터·정류·평활·히스테리시스를 구성하고 실제 EMG 기록으로 활동을 판정한다.
 - [[emg-afe-design-reasoning|EMG 설계 질문과 계산]]: 소자·기준전압·이득·문턱의 유도를 단계별로 정리한다.
 - [[emg-afe-replay-validation|EMG 재생과 검증]]: WFDB·PWL·측정과 문턱 보정의 한계를 기록한다.
+- [[biosignal-system-validation-metrics|생체신호 계측과 시스템 설계의 검증 지표]]: 전극·AFE·ADC·디코더·저전력 IC에서 사용하는 측정 지표와 조건을 정리한다.
 
 ## 프로젝트와 개념의 연결
 
